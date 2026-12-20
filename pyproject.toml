@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shila-xai"
+version = "0.2.0"
+description = "Probability-free Dual-Channel Banzhaf-XOR Conflict Attribution for Ensembles"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20",
+    "matplotlib>=3.5",
+]
